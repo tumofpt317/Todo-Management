@@ -4,7 +4,6 @@ const links = [
   ["♧", "Tủ đồ", "/wardrobe/all"],
   ["◇", "Phối đồ", "/outfits"],
   ["□", "Lịch", "/calendar"],
-  ["↗", "Thống kê", "/analytics"],
   ["○", "Hồ sơ", "/profile"],
 ];
 export default function Sidebar() {

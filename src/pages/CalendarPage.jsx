@@ -48,7 +48,7 @@ export default function CalendarPage() {
             Chọn ngày
             <input
               type="date"
-              value={selectedDate}
+              value={(selectedDate)}
               onChange={(e) => setSelectedDate(e.target.value)}
             />
           </label>

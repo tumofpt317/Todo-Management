@@ -25,10 +25,7 @@ export default function HomePage() {
   return (
     <>
       <header className="topbar">
-        <div>
-          <span className="eyebrow">CHỦ NHẬT, NGÀY 19 THÁNG 7</span>
-          <h2>Chào buổi sáng, Olivia.</h2>
-        </div>
+        
         <Link className="btn btn-dark" to="/add">
           ＋ Thêm món đồ
         </Link>
